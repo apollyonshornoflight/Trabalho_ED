@@ -9,7 +9,7 @@ After processing the input data, the program generates a championship report in 
 ## Authors
 
 | Nickolas Barreiros da Silva | 20252bsi0313 |
-| Alexandre Miguel Brunelli Costa | XXXXXXXXXX |
+| Alexandre Miguel Brunelli Costa | 20252bsi0135 |
 
 ## Used Technologies
 - C
