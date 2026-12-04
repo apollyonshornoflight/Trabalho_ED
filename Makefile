@@ -1,6 +1,3 @@
-# Include generated dependency files
--include $(OBJS:.o=.d)
-
 # Compiler
 CC = gcc
 
@@ -40,3 +37,6 @@ clean:
 # Link object files into the executable
 $(TARGET): $(OBJS)
 	$(CC) $(CFLAGS) -o $@ $(OBJS)
+
+# Include generated dependency files
+-include $(OBJS:.o=.d)
