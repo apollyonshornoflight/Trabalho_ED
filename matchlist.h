@@ -8,24 +8,25 @@ typedef struct matchlist MatchList;
 // cria a lista encadeada
 MatchList *ml_create();
 
-// Checa se tá vazio, se sim, retorna 1, senão retorna 0
+// checa se tá vazio, se sim, retorna 1, senão retorna 0
 int ml_is_empty(MatchList *ml);
 
+// libera a memória da lista
 void ml_free(MatchList *ml); 
 
 // insere match dentro de matchlist
 void ml_insert(MatchList *ml, Match *m);
 
-// Retorna match;
+// retorna match;
 Match *ml_find_match(MatchList *ml, int id);
 
-//Retorna um ponteiro pro primeiro node da lista de partidas
+// retorna um ponteiro pro primeiro nó da lista de partidas
 MatchNode *ml_first(MatchList *ml);
 
-//Retorna um ponteiro pro próximo node de um node
+// retorna um ponteiro pro próximo nó de um node
 MatchNode *ml_next(MatchNode *n);
 
-//Retorna um ponteiro para a partida correspondente de um node
+// retorna um ponteiro para a partida correspondente de um nó
 Match *ml_node_match(MatchNode *n);
 
 #endif
