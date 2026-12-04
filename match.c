@@ -1,4 +1,3 @@
-//Processamento das partidas... criar a struct de match aqui; e funções relacionadas as mesmas
 #include "match.h"
 #include <stdlib.h>
 #include <string.h>
@@ -13,15 +12,12 @@ struct match{
 } ;
 
 Match *Match_Create(int id_match, int id_team1, int id_team2, int t1_goals, int t2_goals){
-  //cria a lista match  
   Match *partida = (Match *)malloc(sizeof(Match));
   
-  //se der problema, volta
   if (partida == NULL){ 
     return NULL; 
   }
 
-  //criação das informações
   partida->id = id_match;
   partida->time_1 = id_team1;
   partida->time_2 = id_team2;
@@ -31,20 +27,14 @@ Match *Match_Create(int id_match, int id_team1, int id_team2, int t1_goals, int 
   return partida;
 }
 
-
-// retorna quem é time 1
 int match_id(Match *m){ return (m == NULL) ? -1 : m->id;}
 
 int id_t1(Match *m){ return (m == NULL) ? -1 : m->time_1;}
-  
-// retorna quem é time 2
+
 int id_t2(Match *m){ return (m == NULL) ? -1 : m->time_2;}
 
-//retorna pontos do time 1
 int goals_t1(Match *m){ return (m == NULL) ? -1 : m->goals_t1;}
 
-//retorna pontos do time 2
 int goals_t2(Match *m){ return (m == NULL) ? -1 : m->goals_t2;}
 
-//libera a partida
 void match_free(Match *m){ free(m);}
